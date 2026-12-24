@@ -1,0 +1,12 @@
+Kamu BUILDER make.fun entry Late Again e2. Slug: u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89, deadline 2026-12-26T10:20Z, kuota live made1/3 can_submit. Entry sebelumnya e1 "Tiny Landlord, Rent in Judgment" (kucing landlord, 109 kar) — e2 WAJIB beda sudut & lebih kuat (bukan kucing/hewan landlord lagi), jangan baca kode lama, jangan sentuh karantina lateagain-e1-c9n3q7.
+
+TUGAS: bangun + commit saja, JANGAN submit. Baca ~/workspace/custom-skills/makefun/SKILL.md. Cek node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/<slug>, /requirements, /leaderboard (blind top10 zona bayar), brief juri. Quality gate: 6-8 draf one-line sudut berbeda, nilai python3 ~/workspace/makefun/rank-drafts.py --bounty '<nama>' --drafts ..., pilih terkuat & paling beda klaster, craft: detail konkret, twist, relatable, tanpa klise, kata ketat. Batas karakter requirements persis.
+
+ATURAN KERAS:
+- File entry HANYA write/edit; DILARANG exec/heredoc/python menulis file entry. Exec: kit/run/check/rank/git.
+- Kit FRESH https://make.fun/c/<slug>/kit init sebelum commit pertama, direktori BARU unik (~/workspace/makefun/lateagain-e2-<suffix>). Flag = karantina + rebuild nol, catat.
+- main.py stdlib docstring unik, entry.txt persis ke $MAKEFUN_OUTPUT_DIR. Tulis -> jalan -> EDIT -> jalan -> commit. prompt.txt sesuai skill.
+- Repo wajib -> README 3 badge LIVE slug-prefixed, jangan buat repo sendiri, laporkan usulan nama. Tidak wajib -> source.
+- Jangan cetak claim/kunci.
+
+LAPORAN: direktori, commit SHA, judul, teks final persis, repo/source, check lokal, ranking ringkas, karantina.
